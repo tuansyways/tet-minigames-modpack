@@ -1,8 +1,8 @@
 # 🧧 Tết Mini-Games Việt Nam — Modpack (Forge 1.20.1)
 
-Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** (100% Tiếng Việt, đồ họa HD, hoạt ảnh 60 FPS) kèm **Yes Steve Model (YSM 2.6.5)** và **3 model Kafka (Honkai: Star Rail)**.
+Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** dành cho **Minecraft Forge 1.20.1** (100% Tiếng Việt, đồ họa HD, hoạt ảnh 60 FPS, siêu nhẹ ~645 KB).
 
-> **Tương thích hoàn toàn với Yes Steve Model** — Không dùng Mixin, hỗ trợ ngồi xuống bàn/chiếu bằng `Shift + Chuột phải`!
+> Không dùng Mixin — tương thích sạch sẽ với mọi mod khác (bao gồm Yes Steve Model và các mod trang trí Tết)! Hỗ trợ ngồi xuống bàn/chiếu bằng `Shift + Chuột phải`.
 
 ---
 
@@ -12,9 +12,9 @@ Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** (100% Ti�
 
 | Gói tải | Dành cho Launcher | Dung lượng | Link tải trực tiếp |
 | :--- | :--- | :---: | :--- |
-| **Gói Copy Vào Game (`.zip`)** | Legacy Launcher, TLauncher, Official Launcher, Server | ~61 MB | [Tải `TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip) |
-| **Gói Modrinth (`.mrpack`)** | Modrinth App, Prism Launcher, HMCL, PCL2, ATLauncher | ~61 MB | [Tải `TetMiniGames_v2.3.0_Forge1.20.1.mrpack`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/TetMiniGames_v2.3.0_Forge1.20.1.mrpack) |
-| **Chỉ riêng Mod Tết (`.jar`)** | Nếu bạn đã có sẵn Yes Steve Model | ~645 KB | [Tải `tetviet-2.3.0.jar`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/tetviet-2.3.0.jar) |
+| **Gói Copy Vào Game (`.zip`)** | Legacy Launcher, TLauncher, Official Launcher, Server | ~645 KB | [Tải `TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip) |
+| **Gói Modrinth (`.mrpack`)** | Modrinth App, Prism Launcher, HMCL, PCL2, ATLauncher | ~645 KB | [Tải `TetMiniGames_v2.3.0_Forge1.20.1.mrpack`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/TetMiniGames_v2.3.0_Forge1.20.1.mrpack) |
+| **File Mod trực tiếp (`.jar`)** | Kéo thẳng vào thư mục `mods/` | ~645 KB | [Tải `tetviet-2.3.0.jar`](https://github.com/tuansyways/tet-minigames-modpack/releases/download/v2.3.0/tetviet-2.3.0.jar) |
 
 ---
 
@@ -31,7 +31,7 @@ Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** (100% Ti�
 7. **Đập Niêu Đất 3D (`nieu_dat_tet` & `gay_dap_nieu`)**: Treo niêu ngoài sân, hỗ trợ chế độ **Bịt Mắt Đập Niêu x2 thưởng** trong 10 giây.
 8. **Bàn Cờ Vua Gỗ Gụ (`ban_co_vua`)**: Đầy đủ luật chuẩn 8x8 (Nhập thành, Bắt Tốt qua đường, Phong Hậu, Chiếu/Chiếu bí), đấu Bot AI hoặc 2 người.
 9. **Bàn Cờ Tướng Ngày Tết (`ban_co_tuong`)**: Đầy đủ luật chuẩn 9x10 (Cung Tướng, Sông, Cản Tượng, Cản Mã, Pháo nhảy ngòi, Lộ Mặt Tướng), đấu Bot AI hoặc 2 người.
-10. **Hỗ trợ Yes Steve Model (`ysm-2.6.5`)**: Tích hợp sẵn **3 model Kafka (Honkai: Star Rail)** — vào game bấm **`Alt + Y`** để chọn model!
+10. **Hệ thống Xu Tết (`xu_tet`)**: Tiền tệ chung dùng đặt cược và nhận thưởng trong các mini-game (hỗ trợ cả chế độ Chơi Vui miễn phí).
 
 ---
 
@@ -39,9 +39,8 @@ Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** (100% Ti�
 
 ### Cách 1 — Legacy Launcher / TLauncher / Minecraft Launcher thường
 1. Mở Launcher và chọn phiên bản **Forge 1.20.1** (khuyên dùng `47.4.29` trở lên).
-2. Tải file **`TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip`**.
-3. Giải nén và chép 2 thư mục `mods` và `config` dán vào thư mục game (`.minecraft` hoặc `game`).
-4. Vào game → chuyển ngôn ngữ sang **Tiếng Việt** (`Options → Language`) để hiển thị đầy đủ nhất.
+2. Tải file **`TetMiniGames_v2.3.0_Forge1.20.1_CopyVaoGame.zip`**, giải nén rồi chép thư mục `mods` dán vào thư mục game (`.minecraft` hoặc `game`) — *hoặc tải thẳng `tetviet-2.3.0.jar` bỏ vào `mods/`*.
+3. Vào game → chuyển ngôn ngữ sang **Tiếng Việt** (`Options → Language`) để hiển thị đầy đủ nhất.
 
 ### Cách 2 — Modrinth App / Prism Launcher / HMCL / PCL2 / ATLauncher
 1. Tải file **`TetMiniGames_v2.3.0_Forge1.20.1.mrpack`**.
@@ -49,8 +48,7 @@ Modpack **10 Mini-Games Tết cổ truyền & Board Games Việt Nam** (100% Ti�
 3. Chờ Launcher tự tải Forge 1.20.1 rồi bấm **Play**!
 
 ### Cách 3 — Chơi chung LAN / Server với bạn bè
-- Mọi người cài cùng phiên bản modpack (`tetviet-2.3.0.jar`).
-- Nếu lập **Server Forge 1.20.1**: copy cả 2 file trong `mods/` và 3 file Kafka trong `config/yes_steve_model/custom/` lên Server để mọi người đều thấy model Kafka của nhau.
+- Mọi người cài cùng file `tetviet-2.3.0.jar` (và bỏ `tetviet-2.3.0.jar` vào thư mục `mods/` của Server nếu lập Server Forge 1.20.1).
 - **Lưu ý**: Đặt tên nhân vật **không có dấu cách** (ví dụ `May_parky`, tránh `May parky`) để không gặp lỗi `Invalid characters in username` khi vào LAN/Server.
 
 ---
