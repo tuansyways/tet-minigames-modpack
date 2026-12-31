@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "C C",
+    "CCC"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:terracotta"
+    }
+  },
+  "result": {
+    "item": "tetviet:nieu_dat_tet",
+    "count": 2
+  }
+}

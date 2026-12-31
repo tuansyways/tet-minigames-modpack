@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tetviet:block/chieu_coi_tet"
+    },
+    "facing=east": {
+      "model": "tetviet:block/chieu_coi_tet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tetviet:block/chieu_coi_tet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tetviet:block/chieu_coi_tet",
+      "y": 270
+    }
+  }
+}

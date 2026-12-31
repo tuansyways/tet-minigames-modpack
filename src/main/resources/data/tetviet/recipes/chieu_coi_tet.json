@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "WKW",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:red_carpet"
+    },
+    "W": {
+      "item": "minecraft:wheat"
+    },
+    "K": {
+      "item": "tetviet:bo_bai_tu_lo_kho"
+    }
+  },
+  "result": {
+    "item": "tetviet:chieu_coi_tet",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "tetviet:ban_bau_cua",
+    "tetviet:ban_o_an_quan",
+    "tetviet:ban_xoc_dia",
+    "tetviet:ban_vong_quay",
+    "tetviet:ban_co_vua",
+    "tetviet:ban_co_tuong",
+    "tetviet:ban_uno"
+  ]
+}

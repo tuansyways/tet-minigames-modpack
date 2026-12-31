@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tetviet:item/bo_bai_tu_lo_kho"
+  }
+}

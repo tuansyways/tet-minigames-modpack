@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "tetviet:block/ban_vong_quay"
+    },
+    "facing=east": {
+      "model": "tetviet:block/ban_vong_quay",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "tetviet:block/ban_vong_quay",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "tetviet:block/ban_vong_quay",
+      "y": 270
+    }
+  }
+}
